@@ -40,6 +40,7 @@ On macOS Sierra and later, spctl can be used to assess a disk image's signature,
   * [OS X: Creating Packages from the Command Line - Tutorial and a Makefile - Part II](http://thegreyblog.blogspot.kr/2014/06/os-x-creating-packages-from-command.html)
 * [OSX flat packages](http://matthew-brett.github.io/docosx/flat_packages.html)
 * [Distribution Definition XML Schema Reference@Apple](https://developer.apple.com/library/content/documentation/DeveloperTools/Reference/DistributionDefinitionRef/Chapters/Introduction.html)
+* [InstallerJS@Apple](https://developer.apple.com/documentation/installerjs)
     
 ### Code Signing
 * [Technical Note TN2206 macOS Code Signing In Depth@Apple](https://developer.apple.com/library/content/technotes/tn2206/_index.html)
