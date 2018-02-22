@@ -33,6 +33,7 @@ On macOS Sierra and later, spctl can be used to assess a disk image's signature,
 
 ### Packaging
 * [Making OS X Installer Packages like a Pro - Xcode Developer ID ready pkg@StackOverflow](https://stackoverflow.com/questions/11487596/making-os-x-installer-packages-like-a-pro-xcode-developer-id-ready-pkg/11487658#11487658)
+  * [Mac OS X 安装包学习笔记和示例。](https://github.com/hudongcheng/osx-pkg-study)
 * [Packaging guidelines for macOS](https://themacwrangler.wordpress.com/2017/04/28/packaging-guidelines-for-mac-os/)
   * [Packages](http://s.sudre.free.fr/Software/Packages/about.html)
     * [Packages User Guide](http://s.sudre.free.fr/Software/documentation/Packages/en_2017/index.html)
